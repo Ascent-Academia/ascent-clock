@@ -7,7 +7,9 @@
 A clean, full-screen exam clock for running VCE trial exams at Ascent Academia.
 It shows the time with seconds, reading and writing time, regular time checks and the time remaining. It is designed to be projected on a large TV or 4K projector.
 
-**Open the clock:** [ascent-academia.github.io/ascent-clock](https://ascent-academia.github.io/ascent-clock/)
+**Open the clock:** [ascentacademia.com.au/exam-clock](https://ascentacademia.com.au/exam-clock/)
+
+> **Moved (December 2026).** The clock now lives in the `ascent-academia-website` repo (`public/exam-clock/`): make changes there. The old GitHub Pages address only redirects to it, and the other files here are no longer used.
 
 It works in any modern browser (Chrome, Edge, Safari, Firefox) on a laptop, TV, tablet or phone, with nothing to install.
 
